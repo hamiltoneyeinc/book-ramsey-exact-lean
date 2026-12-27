@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: Cite this repository and its companion preprint.
+title: "Exact Book Ramsey Number R(B_9, B_15) = 49 via Bordered Spectral Obstructions and Lean 4 Verification"
+type: software
+authors:
+  - family-names: Hamilton
+    given-names: Christopher
+    orcid: "https://orcid.org/0009-0007-5367-8615"
+license: MIT
+repository-code: "https://github.com/hamiltoneyeinc/book-ramsey-exact-lean"

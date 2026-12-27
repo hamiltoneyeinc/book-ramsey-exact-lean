@@ -1,0 +1,18 @@
+{
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "--run",
+    "scripts/check_lean.lean",
+    "replays/book-ramsey-9-15-pos49.json"
+  ],
+  "returncode": 0,
+  "replay_seconds": 5887.0,
+  "peak_rss_kib": 14993660,
+  "swaps": 0,
+  "checker_sha256": "671b5b0594e0d254be960607d185eff8048f878e5aa616d1b549fec0649978dd",
+  "request_sha256": "a542fd484add32ced05c348449b98e31a81b3a142f7af4872fb4a21f19e503f6",
+  "positive_errors": {},
+  "stdout": "{}\n"
+}

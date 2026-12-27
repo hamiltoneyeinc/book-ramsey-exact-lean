@@ -1,0 +1,26 @@
+[
+  {
+    "id": "upper-49",
+    "statementModule": "LeapsInBounds.Statements.BookRamsey",
+    "statement": "LeapsInBounds.BookRamsey.UpperBound",
+    "args": [9, 15, 49],
+    "proofModule": "LeapsInBounds.Proofs.BookRamsey915.Bound",
+    "theorem": "LeapsInBounds.Proofs.BookRamsey915.upper"
+  },
+  {
+    "id": "mathlib-49",
+    "statementModule": "LeapsInBounds.Statements.BookRamsey",
+    "statement": "LeapsInBounds.BookRamsey.UpperBound",
+    "args": [9, 15, 49],
+    "proofModule": "LeapsInBounds.Proofs.BookRamsey915.MathlibUpper",
+    "theorem": "LeapsInBounds.Proofs.BookRamsey915.upper49_mathlib"
+  },
+  {
+    "id": "statement-match-49",
+    "statementModule": "LeapsInBounds.Proofs.BookRamsey915.StatementMatch",
+    "statement": "LeapsInBounds.Proofs.BookRamsey915.StatementMatch.statementMatch",
+    "args": [9, 15, 49],
+    "proofModule": "LeapsInBounds.Proofs.BookRamsey915.StatementMatch",
+    "theorem": "LeapsInBounds.Proofs.BookRamsey915.StatementMatch.statement"
+  }
+]
